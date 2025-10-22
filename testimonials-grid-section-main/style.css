@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Barlow Semi Condensed", sans-serif; 
+}
+main{
+    background-color:  hsl(214, 17%, 92%);
+    display: flex;
+    justify-content: center;
+}
+main>section{
+    background-color: antiquewhite;
+    width: 70%;
+    display: grid;
+    grid-template-columns:25% 25% 25% 25%;
+    grid-template-rows: 25em;
+    gap: 2em;
+}
+main>section>article{
+    border-radius: 0.5em;
+    padding: 2em;
+}
+#art1{
+    grid-column: span 2;
+    background-color: hsl(263, 55%, 52%);
+}
+#art2{
+    background-color: hsl(217, 19%, 35%) ;
+
+}
+#art3{
+    grid-row: span 2;
+    background-color:hsl(0, 0%, 100%) ;
+}
+#art4{
+    background-color:hsl(0, 0%, 100%)
+    ;
+
+}
+#art5{
+    grid-column: span 2;
+    background-color: hsl(0, 0%, 7%)
+    ;
+}
